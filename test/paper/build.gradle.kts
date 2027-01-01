@@ -9,7 +9,7 @@ dependencies {
     // Libraries
     implementation(project(":platform:paper"))
     implementation("io.github.revxrsal:lamp.common:4.0.1")
-    implementation("io.github.revxrsal:lamp.bukkit:4.0.1")
+    implementation("io.github.revxrsal:lamp.bukkit:4.0.2")
 }
 
 tasks {
